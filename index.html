@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip Card Container</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        integrity="sha512-Yo12wWUeC8X1h7YlNv0oBv6f9/V5WtM2PAE9mRiFQwF6f3QJnI6HscfrF3YhQ7PwChDL8AJ+ScGdgLZcQuZmCw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="flip-card" id="flipCard">
+            <div class="flip-card-inner">
+
+                <!-- FRONT: LOGIN -->
+                <div class="flip-card-front">
+                    <form id="loginForm">
+                        <h1 style="color: black; text-align: center;">Login</h1>
+                        <input type="text" placeholder="Username" id="user-sigin" required>
+                        <input type="password" placeholder="Password" id="password-sigin" required>
+
+                    
+
+                        <button type="button" class="btn btn primary" id="button-login">Ingresar</button>
+
+                        <!-- 🔹 Botones agregados -->
+                        <button type="button" class="btn btn secondary" id="changePassword">
+                            <i class="fas fa-key"></i> Cambiar Contraseña
+                        </button>
+                        <button type="button" class="btn btn secondary" id="recoverPassword">
+                            <i class="fas fa-unlock"></i> Recuperar Contraseña
+                        </button>
+                        <button type="button" style="color: white; background-color: rgb(230, 56, 56);" id="deleateaccounts">
+                            <i class="fas fa-unlock"></i> Eliminar cuentas
+                        </button>
+                       
+                    </form>
+                    <span class="toggle-text" id="registerText">Register</span>
+                </div>
+
+                <!-- BACK: REGISTER -->
+                <div class="flip-card-back">
+                    <form id="registerForm">
+                        <h1 style="color: black; text-align: center;">Register</h1>
+                        <input type="text" placeholder="Name" id="name-sigun" required>
+                        <input type="text" placeholder="Username" id="user-sigun" required>
+                        <input type="password" placeholder="Password" id="password-sigun" required>
+                        <button type="button" id="button-sigun">Register</button>
+                    </form>
+                    <span class="toggle-text" id="loginText">Back to Login</span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/sigun.js"></script>
+    <script src="js/sigin.js"></script>
+    <script src="js/deleateaccounts.js"></script>
+    <script>
+
+        document.getElementById("changePassword").addEventListener("click", function () {
+            window.location.href = "changePassword.html";
+        });
+
+        document.getElementById("recoverPassword").addEventListener("click", function () {
+            window.location.href = "recuperarcontraseña.html";
+        });
+        
+    </script>
+</body>
+
+</html>
